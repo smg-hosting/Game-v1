@@ -1,0 +1,6 @@
+{
+  "name": "Delivery Man Simulator",
+  "description": "Ultra-realistic 3D open-world motorcycle delivery simulator set in a Bangladesh-inspired city with offline progression, customization, and career missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
